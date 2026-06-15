@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "figma-lit": {
+      "command": "node",
+      "args": ["D:\\POC\\LIT\\lit-demo\\agent\\figma-to-lit-agent.mjs"],
+      "env": {
+        "FIGMA_ACCESS_TOKEN": "COMPLETA_CON_TU_TOKEN_LOCALMENTE"
+      }
+    }
+  },
+  "allowedCommands": [
+    "node",
+    "powershell"
+  ]
+}

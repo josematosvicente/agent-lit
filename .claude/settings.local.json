@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($c = \\(Get-Command py -ErrorAction SilentlyContinue\\); if \\($c\\) { \"py found: $\\($c.Source\\)\" } else { \"no py\" })",
+      "PowerShell($t = [System.IO.File]::ReadAllText\\('C:\\\\Users\\\\LENOVO\\\\.claude\\\\projects\\\\D--POC-LIT-lit-demo\\\\cc919180-a2be-4b94-90fd-1ff0f7279179\\\\tool-results\\\\mcp-figma-lit-obtener_diseno_figma-1781195442963.txt'\\); \"Length: $\\($t.Length\\)\")",
+      "PowerShell(python -c \"f=open\\(r'C:\\\\Users\\\\LENOVO\\\\.claude\\\\projects\\\\D--POC-LIT-lit-demo\\\\a53d5e70-27df-4185-8d7d-b47f00593f7c\\\\tool-results\\\\mcp-figma-lit-obtener_diseno_figma-1781197166193.txt','r',encoding='utf-8'\\); d=f.read\\(\\); print\\(len\\(d\\)\\); print\\(d[0:80000]\\)\")",
+      "PowerShell($cmds = @\\('python3','py'\\); foreach\\($c in $cmds\\){ $p = \\(Get-Command $c -ErrorAction SilentlyContinue\\); if\\($p\\){ \"$c -> $\\($p.Source\\)\" } else { \"$c not found\" } })",
+      "PowerShell($f = 'C:\\\\Users\\\\LENOVO\\\\.claude\\\\projects\\\\D--POC-LIT-lit-demo\\\\a53d5e70-27df-4185-8d7d-b47f00593f7c\\\\tool-results\\\\mcp-figma-lit-obtener_diseno_figma-1781197166193.txt'; $lc = \\(Get-Content $f | Measure-Object -Line\\).Lines; $fi = Get-Item $f; \"Chars: $\\($fi.Length\\)\"; \"Lines: $lc\")",
+      "PowerShell($f = 'C:\\\\Users\\\\LENOVO\\\\.claude\\\\projects\\\\D--POC-LIT-lit-demo\\\\a53d5e70-27df-4185-8d7d-b47f00593f7c\\\\tool-results\\\\mcp-figma-lit-obtener_diseno_figma-1781197166193.txt'; $raw = Get-Content -Raw $f; \"len=$\\($raw.Length\\)\"; $raw.Substring\\(0,400\\))"
+    ]
+  }
+}
